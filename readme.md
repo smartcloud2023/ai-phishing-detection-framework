@@ -2,7 +2,7 @@
 
 #  Honeypot to Kafka then to Databricks Streaming Pipeline
 
-##  Overview
+##  Overview.
 
 This project implements an end-to-end **cybersecurity data pipeline** that captures attack data from a honeypot environment, streams it through Kafka, and processes it in Databricks for analytics and machine learning.
 
