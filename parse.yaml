@@ -1,0 +1,18 @@
+
+# ============================================
+# Parser for Cowrie JSON logs
+# ============================================
+
+[PARSER]
+    Name   json
+    Format json
+
+
+# ============================================
+# Parser for Honeytrap attacker.log
+# ============================================
+
+[PARSER]
+    Name        honeytrap_parser
+    Format      regex
+    Regex       ^\[(?<timestamp>[^\]]+)\]\s+(?<protocol>\w+)\s+(?<src_ip>[^:]+):(?<src_port>\d+)\s+->\s+(?<dst_ip>[^:]+):(?<dst_port>\d+)\s+(?<hash1>\w+)\s+(?<hash2>\w+)\s+\((?<bytes>\d+)\sbytes\)

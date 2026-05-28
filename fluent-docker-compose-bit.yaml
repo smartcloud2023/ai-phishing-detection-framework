@@ -1,0 +1,17 @@
+
+
+# Docker Compose file for deploying Fluent-Bit
+#=====================================================
+services:
+  fluent-bit-cowrie:
+    image: fluent/fluent-bit:3.2
+    container_name: fluent-bit-cowrie
+    volumes:
+      - /home/smartobi/tpotce/data:/data:ro
+      - ./fluent-bit/fluent-bit.conf:/fluent-bit/etc/fluent-bit.conf:ro
+      - ./fluent-bit/parsers.conf:/fluent-bit/etc/parsers.conf:ro
+      - fluentbit_state:/fluent-bit/state
+    restart: unless-stopped
+
+volumes:
+  fluentbit_state:
